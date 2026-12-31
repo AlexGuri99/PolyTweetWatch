@@ -1,8 +1,7 @@
 {
   "sourceLocale": "en",
   "files": {
-    "en": "locales/en.json",
-    "ru": "locales/ru.json"
+    "en": "locales/en.json"
   },
   "glossary": {
     "terms": {},
