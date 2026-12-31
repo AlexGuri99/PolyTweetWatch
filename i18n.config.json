@@ -1,0 +1,10 @@
+{
+  "sourceLocale": "en",
+  "files": {
+    "en": "locales/en.json"
+  },
+  "glossary": {
+    "terms": {},
+    "doNotTranslate": []
+  }
+}
